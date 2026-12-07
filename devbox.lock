@@ -289,51 +289,41 @@
         }
       }
     },
-    "trivy@0.53.0": {
-      "last_modified": "2024-07-07T16:08:25Z",
-      "resolved": "github:NixOS/nixpkgs/ab82a9612aa45284d4adf69ee81871a389669a9e#trivy",
+    "trivy@0.77.0": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#trivy",
       "source": "devbox-search",
-      "version": "0.53.0",
+      "version": "0.77.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/llf8zg8x45jkpsqdx9z1288dzaz80mp5-trivy-0.53.0",
+              "path": "/nix/store/aal3vff2rpgswrir31h23rbnsr8vhsx7-trivy-0.77.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/llf8zg8x45jkpsqdx9z1288dzaz80mp5-trivy-0.53.0"
+          "store_path": "/nix/store/aal3vff2rpgswrir31h23rbnsr8vhsx7-trivy-0.77.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/s76rmrxra8v1znwpipm6kh8qsz2mn042-trivy-0.53.0",
+              "path": "/nix/store/qp5w8jx5fj8w7fr34ag1y4prkbmkkryd-trivy-0.77.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/s76rmrxra8v1znwpipm6kh8qsz2mn042-trivy-0.53.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/88xbhvszd70zhs6zrsngzdzjg51vaw41-trivy-0.53.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/88xbhvszd70zhs6zrsngzdzjg51vaw41-trivy-0.53.0"
+          "store_path": "/nix/store/qp5w8jx5fj8w7fr34ag1y4prkbmkkryd-trivy-0.77.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/z0p72j0ymvw6ydkm2kgk0pdm5dfa4gjy-trivy-0.53.0",
+              "path": "/nix/store/pbh1rf00i5si3jaqwv0iczqlim6dmjzz-trivy-0.77.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/z0p72j0ymvw6ydkm2kgk0pdm5dfa4gjy-trivy-0.53.0"
+          "store_path": "/nix/store/pbh1rf00i5si3jaqwv0iczqlim6dmjzz-trivy-0.77.0"
         }
       }
     }
