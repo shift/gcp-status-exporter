@@ -241,51 +241,41 @@
         }
       }
     },
-    "syft@1.8.0": {
-      "last_modified": "2024-07-07T16:08:25Z",
-      "resolved": "github:NixOS/nixpkgs/ab82a9612aa45284d4adf69ee81871a389669a9e#syft",
+    "syft@1.58.0": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#syft",
       "source": "devbox-search",
-      "version": "1.8.0",
+      "version": "1.58.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/6g6syl5cvh33drvjflzhmq86fqb8qgj8-syft-1.8.0",
+              "path": "/nix/store/y9kynzjg7v1mb0mncg1ydmmx3kysj1dq-syft-1.58.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/6g6syl5cvh33drvjflzhmq86fqb8qgj8-syft-1.8.0"
+          "store_path": "/nix/store/y9kynzjg7v1mb0mncg1ydmmx3kysj1dq-syft-1.58.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/mqs876b6l7ipfl7gppwgjii468iq88x7-syft-1.8.0",
+              "path": "/nix/store/jfbj0bkvg7zgp9xx9yvir0x4xj82p8mv-syft-1.58.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/mqs876b6l7ipfl7gppwgjii468iq88x7-syft-1.8.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/i1y1bad111phixagqigdjwzd46bn2f1w-syft-1.8.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/i1y1bad111phixagqigdjwzd46bn2f1w-syft-1.8.0"
+          "store_path": "/nix/store/jfbj0bkvg7zgp9xx9yvir0x4xj82p8mv-syft-1.58.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/bc72r1c4la1kkjlzlfw9wj49944i3laq-syft-1.8.0",
+              "path": "/nix/store/b7fvb26hwqqqsyih8s16vpzawxp56am3-syft-1.58.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/bc72r1c4la1kkjlzlfw9wj49944i3laq-syft-1.8.0"
+          "store_path": "/nix/store/b7fvb26hwqqqsyih8s16vpzawxp56am3-syft-1.58.0"
         }
       }
     },
